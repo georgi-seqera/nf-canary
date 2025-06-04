@@ -84,6 +84,9 @@ process TEST_INPUT {
     """
     pwd
     ls
+    sleep 60
+    cat $input
+    sleep 60
     cat $input
     """
 }
