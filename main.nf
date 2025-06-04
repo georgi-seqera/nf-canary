@@ -82,6 +82,8 @@ process TEST_INPUT {
 
     script:
     """
+    pwd
+    ls
     cat $input
     """
 }
