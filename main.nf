@@ -83,10 +83,8 @@ process TEST_INPUT {
     script:
     """
     pwd
-    ls
-    sleep 60
-    cat $input
-    sleep 60
+    ls -l
+    echo 'Trying to cat $input'
     cat $input
     """
 }
